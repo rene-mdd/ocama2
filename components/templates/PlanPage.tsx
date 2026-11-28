@@ -52,10 +52,10 @@ export async function PlanPage({ lang }: { lang: Locale }) {
             <div className="mrow b-none pt-p4">
               <h5>{arrival.reservations_title}</h5>
               <p>
-                <a href={telUrl(site.phone)} className="c-sea-deep">
+                {/* <a href={telUrl(site.phone)} className="c-sea-deep">
                   {site.phone_display}
                 </a>{' '}
-                <ContactLabel text={site.t.phone_label} />
+                <ContactLabel text={site.t.phone_label} /> */}
                 <br />
                 {site.whatsapp && (
                   <>

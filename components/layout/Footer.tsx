@@ -38,7 +38,7 @@ export function Footer({ site, t, explore, planHref }: Props) {
                 <A href={planHref}>{t.footer_plan_getting_here}</A>
               </li>
               <li>
-                <a href={telUrl(site.phone)}>{site.phone_display}</a> <ContactLabel text={t.phone_label} />
+                {/* <a href={telUrl(site.phone)}>{site.phone_display}</a> <ContactLabel text={t.phone_label} /> */}
               </li>
               {site.whatsapp && (
                 <li>
